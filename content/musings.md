@@ -8,3 +8,4 @@ Observations or thoughts expressed
 - [Anger](/musings/anger)
 - [Overload](/musings/overload)
 - [Good Day](/musings/good-day)
+- [Incompetence](/musings/incompetence)
